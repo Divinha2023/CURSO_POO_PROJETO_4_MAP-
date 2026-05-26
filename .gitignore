@@ -1,0 +1,8 @@
+bin/
+*.class
+
+.vscode/
+.metadata/
+
+java-run-out.txt
+java-run-err.txt

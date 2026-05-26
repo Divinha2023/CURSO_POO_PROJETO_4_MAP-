@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:georss="http://www.georss.org/georss">
+  <title>Sample earthquakes for module 5</title>
+  <entry>
+    <title>M 4.4 - 5 km SW of San Francisco, California</title>
+    <updated>2026-05-25T10:15:00Z</updated>
+    <georss:point>37.742 -122.447</georss:point>
+    <georss:elev>-12000</georss:elev>
+  </entry>
+  <entry>
+    <title>M 6.2 - off the east coast of Honshu, Japan</title>
+    <updated>2026-05-24T08:40:00Z</updated>
+    <georss:point>36.200 142.100</georss:point>
+    <georss:elev>-41000</georss:elev>
+  </entry>
+  <entry>
+    <title>M 5.3 - near Santiago, Chile</title>
+    <updated>2026-05-23T16:25:00Z</updated>
+    <georss:point>-33.450 -70.660</georss:point>
+    <georss:elev>-35000</georss:elev>
+  </entry>
+  <entry>
+    <title>M 6.7 - Banda Sea, Indonesia region</title>
+    <updated>2026-05-22T22:50:00Z</updated>
+    <georss:point>-4.200 129.900</georss:point>
+    <georss:elev>-120000</georss:elev>
+  </entry>
+  <entry>
+    <title>M 5.8 - south of the Kermadec Islands</title>
+    <updated>2026-05-21T04:12:00Z</updated>
+    <georss:point>-32.100 -177.500</georss:point>
+    <georss:elev>-24000</georss:elev>
+  </entry>
+</feed>

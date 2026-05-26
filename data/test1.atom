@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:georss="http://www.georss.org/georss">
+  <title>Module 4 test feed 1</title>
+  <entry>
+    <title>M 4.0 - near San Francisco, California</title>
+    <updated>2026-05-25T10:15:00Z</updated>
+    <georss:point>37.742 -122.447</georss:point>
+    <georss:elev>-12000</georss:elev>
+  </entry>
+  <entry>
+    <title>M 5.1 - near Santiago, Chile</title>
+    <updated>2026-05-24T16:25:00Z</updated>
+    <georss:point>-33.450 -70.660</georss:point>
+    <georss:elev>-35000</georss:elev>
+  </entry>
+  <entry>
+    <title>M 4.8 - Pacific Ocean</title>
+    <updated>2026-05-23T04:12:00Z</updated>
+    <georss:point>-32.100 -177.500</georss:point>
+    <georss:elev>-24000</georss:elev>
+  </entry>
+</feed>

@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "United States" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [ -125.0, 24.0 ],
+            [ -66.0, 24.0 ],
+            [ -66.0, 50.0 ],
+            [ -125.0, 50.0 ],
+            [ -125.0, 24.0 ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Chile" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [ -76.5, -56.0 ],
+            [ -66.0, -56.0 ],
+            [ -66.0, -17.0 ],
+            [ -76.5, -17.0 ],
+            [ -76.5, -56.0 ]
+          ]
+        ]
+      }
+    }
+  ]
+}
